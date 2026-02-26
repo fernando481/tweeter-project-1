@@ -1,0 +1,129 @@
+.navbar {
+    width: 100%;
+    background-color: #1da1f2;
+    color: white;
+    padding: 15px 0;
+}
+
+.nav-content {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+
+
+.container {
+    width: 90%;
+    max-width: 700px;
+    margin: 30px auto;
+}
+
+.tweet-form {
+    display: flex;
+    gap: 15px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+.profile-pic {
+    width: 60px;
+    height: 60px;
+    background-color: gray;
+    border-radius: 50%;
+}
+
+.form-content {
+    flex: 1;
+}
+
+textarea {
+    width: 100%;
+    height: 80px;
+    padding: 10px;
+    resize: none;
+}
+
+.form-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+button {
+    background-color: #1da1f2;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+
+button:hover {
+    background-color: #0d8ddb;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+button:disabled {
+    background-color: gray;
+    cursor: not-allowed;
+}
+
+
+.tweet {
+    display: flex;
+    gap: 15px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.tweet-header {
+    margin-bottom: 5px;
+}
+
+.username {
+    color: gray;
+    font-size: 14px;
+    margin-left: 5px;
+}
+
+.tweet-icons {
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-around;
+    color: gray;
+    font-size: 18px;
+}
+
+/*   AI help with this part  */
+
+
+@media (max-width: 600px) {
+    .tweet-form,
+    .tweet {
+        flex-direction: column;
+    }
+
+    .profile-pic {
+        width: 40px;
+        height: 40px;
+    }
+
+    textarea {
+        height: 70px;
+    }
+}
+
+/*   AI help with this part  */
